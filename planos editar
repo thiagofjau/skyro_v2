@@ -1,0 +1,81 @@
+<!-- //teste new planos -->
+    <section class="pricing" id="pricing">
+        <h2 class="heading" id="planos">Nossos Planos</h2>
+        <div class="pricing-container">
+
+            <!-- Plano Sky Lite -->
+            <div class="price-box">
+                <h3>Sky Lite</h3>
+                <div class="price">R$ 590/mês</div>
+                <ul class="features">
+                    <li class="feature-item">Site Profissional (one page)</li>
+                    <li class="feature-item">Manutenção mensal</li>
+                    <li class="feature-item">1 ano de domínio grátis</li>
+                    <li class="feature-item">Hospedagem Inclusa</li>
+                    <!-- <li class="feature-item">SSL Grátis</li> -->
+                    <li class="feature-item">Otimização SEO</li>
+                    <li class="feature-item">Integração com WhatsApp</li>
+                    <li class="feature-item">1 Conta de Email Profissional</li>
+                    <li class="feature-item">Suporte por limitado</li>
+                    <li class="feature-item">Gestão Instagram e Facebook</li>
+                    <li class="feature-item">12 Posts por mês</li>
+                    <li class="feature-item">Análise de Resultados trimestal</li>
+                </ul>
+                <a
+                    href="https://api.whatsapp.com/send/?phone=5514996959357&text=Olá!+Me+interessei+no+plano+SkyLite.%20">
+                    <button class="price-btn">Eu Quero</button></a>
+            </div>
+
+            <!-- Plano Sky Growth -->
+            <div class="price-box">
+                <h3>Sky Growth</h3>
+                <div class="price">R$ 890/mês</div>
+                <ul class="features">
+                    <li class="feature-item">Site Profissional c/ 4 páginas</li>
+                    <li class="feature-item">Manutenção quinzenal</li>
+                    <li class="feature-item">2 anos de domínio grátis</li>
+                    <li class="feature-item">Hospedagem Inclusa</li>
+                    <li class="feature-item">SSL Grátis</li>
+                    <li class="feature-item">Otimização SEO</li>
+                    <li class="feature-item">Consultoria SEO</li>
+                    <li class="feature-item">Integração com WhatsApp</li>
+                    <li class="feature-item">1 Conta de Email Profissional</li>
+                    <li class="feature-item">Suporte por Whatsapp</li>
+                    <li class="feature-item">Gestão Instagram e Facebook</li>
+                    <li class="feature-item">12 Posts por mês</li>
+                    <li class="feature-item">Análise de Resultados bimestral</li>
+                    <li class="feature-item">Reunião mensal (presencial/virtual)</li>
+                </ul>
+                <a
+                    href="https://api.whatsapp.com/send/?phone=5514996959357&text=Olá!+Me+interessei+no+plano+SkyGrowth.%20">
+                    <button class="price-btn">Eu Quero</button></a>
+            </div>
+
+            <!-- Plano Sky Pro -->
+            <div class="price-box">
+                <h3>Sky Pro</h3>
+                <div class="price">R$ 1290/mês</div>
+                <ul class="features">
+                    <li class="feature-item">Site Profissional c/ 4 páginas</li>
+                    <li class="feature-item">Manutenção semanal</li>
+                    <li class="feature-item">Blog integrado ao seu site profissional</li>
+                    <li class="feature-item">Postagem em seu blog semanalmente</li>
+                    <li class="feature-item">3 anos de domínio grátis</li>
+                    <li class="feature-item">Hospedagem Inclusa</li>
+                    <li class="feature-item">SSL Grátis</li>
+                    <li class="feature-item">Otimização SEO</li>
+                    <li class="feature-item">Consultoria SEO</li>
+                    <li class="feature-item">Integração com WhatsApp</li>
+                    <li class="feature-item">3 Contas de Email Profissional</li>
+                    <li class="feature-item">Suporte por Whatsapp</li>
+                    <li class="feature-item">Gestão Instagram e Facebook</li>
+                    <li class="feature-item">12 Posts por mês</li>
+                    <li class="feature-item">Análise de Resultados mensal</li>
+                    <li class="feature-item">Reunião Semanal (presencial/virtual)</li>
+                </ul>
+                <a
+                    href="https://api.whatsapp.com/send/?phone=5514996959357&text=Olá!+Me+interessei+no+plano+SkyPro.%20">
+                    <button class="price-btn">Eu Quero</button></a>
+            </div>
+        </div>
+    </section>
